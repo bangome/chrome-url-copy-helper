@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "URL Copy Helper",
+  "version": "1.0",
+  "description": "Copy URLs from current tab or all tabs with keyboard shortcuts",
+  "permissions": [
+    "tabs",
+    "clipboardWrite",
+    "activeTab",
+    "notifications",
+    "scripting",
+    "storage",
+    "offscreen"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "copy-current-url": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+C",
+        "mac": "Command+Shift+C"
+      },
+      "description": "Copy current tab URL"
+    },
+    "copy-all-urls": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+A",
+        "mac": "Command+Shift+A"
+      },
+      "description": "Copy all tabs URLs"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
